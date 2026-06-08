@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profilime Hoş Geldin!</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background-color: #0d0d12; color: #fff; font-family: sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; overflow: hidden; }
+        .container { text-align: center; background: #16161f; padding: 40px; border-radius: 20px; border: 1px solid #232332; box-shadow: 0 15px 35px rgba(0,0,0,0.6); width: 340px; }
+        .panda { position: relative; width: 160px; height: 160px; margin: 0 auto 25px auto; }
+        .face { width: 140px; height: 130px; background: #ffffff; border-radius: 70px 70px 60px 60px; position: absolute; bottom: 0; left: 10px; box-shadow: inset 0 -5px 0 #e0e0e0; }
+        .ear { width: 45px; height: 45px; background: #1e1e24; border-radius: 50%; position: absolute; top: 5px; }
+        .ear.left { left: 5px; } .ear.right { right: 5px; }
+        .eye-patch { width: 40px; height: 48px; background: #1e1e24; border-radius: 50% 50% 45% 45%; position: absolute; top: 40px; }
+        .eye-patch.left { left: 25px; transform: rotate(-15deg); }
+        .eye-patch.right { right: 25px; transform: rotate(15deg); }
+        .pupil { width: 12px; height: 12px; background: #fff; border-radius: 50%; position: absolute; top: 15px; left: 14px; }
+        .nose { width: 18px; height: 12px; background: #1e1e24; border-radius: 50px / 30px; position: absolute; top: 85px; left: 61px; }
+        .hand { width: 35px; height: 35px; background: #1e1e24; border-radius: 50%; position: absolute; top: 85px; right: -5px; transform-origin: bottom left; animation: wave 1.2s ease-in-out infinite alternate; }
+        @keyframes wave { 0% { transform: rotate(0deg); } 100% { transform: rotate(-40deg); } }
+        h1 { font-size: 22px; margin-bottom: 5px; }
+        p { color: #72767d; font-size: 14px; margin-bottom: 25px; }
+        .btn { display: block; color: white; text-decoration: none; padding: 12px; margin: 10px 0; border-radius: 8px; font-weight: bold; transition: 0.2s; background: #e1306c; }
+        .btn.tt { background: #000; border: 1px solid #ffffff30; }
+        .btn.dc { background: #5865F2; } /* Discord Rengi */
+        .btn:hover { transform: scale(1.03); }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="panda">
+        <div class="ear left"></div><div class="ear right"></div>
+        <div class="face">
+            <div class="eye-patch left"><div class="pupil"></div></div>
+            <div class="eye-patch right"><div class="pupil"></div></div>
+            <div class="nose"></div>
+        </div>
+        <div class="hand"></div>
+    </div>
+    <h1>Profilime Hoş Geldin! 👋</h1>
+    <p>Bana aşağıdaki platformlardan ulaşabilirsin.</p>
+    
+    <a href="https://discord.com/users/d1scordrepublic" class="btn dc" target="_blank">Discord: d1scordrepublic</a>
+</div>
+</body>
+</html>
